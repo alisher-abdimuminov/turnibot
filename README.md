@@ -11,11 +11,14 @@ uv run main.py
 
 ## Deploy (Ubuntu/Debian server)
 
+Serverda:
+
 ```bash
-./deploy.sh root@SERVER_IP          # birinchi o'rnatish va har bir yangilash
-./deploy.sh ubuntu@SERVER_IP -p 2222
+git clone https://github.com/alisher-abdimuminov/turnibot.git
+cd turnibot
+./deploy.sh          # BOT_TOKEN va ADMINS ni so'raydi
 ```
 
-Skript serverga `uv` o'rnatadi, kodni va `.env` ni ko'chiradi, `systemd` xizmatini yaratib botni ishga tushiradi.
+Yangilash: `cd turnibot && ./deploy.sh` (GitHub'dan tortadi va qayta ishga tushiradi).
 
-Loglar: `ssh root@SERVER_IP 'journalctl -u turnibot -f'`
+Loglar: `journalctl -u turnibot -f`
